@@ -1,0 +1,98 @@
+proxies:
+  - name: "vless-reality"
+    type: vless
+    server: 8.209.206.213
+    port: 24885
+    uuid: 1090fe90-6744-4438-909f-4ba5a05c5203
+    alterId: 0
+    cipher: none
+    flow: xtls-rprx-vision
+    security: reality
+    sni: www.microsoft.com
+    fingerprint: chrome
+    pbk: cCnvIVdoly4jt5omLeUw7d720zQ_0GSfFXJ0YlvftgU
+    sid: ca10a087c1e2e26d
+    network: tcp
+
+  - name: "vless-grpc-reality"
+    type: vless
+    server: 8.209.206.213
+    port: 15407
+    uuid: 1090fe90-6744-4438-909f-4ba5a05c5203
+    alterId: 0
+    cipher: none
+    security: reality
+    sni: www.microsoft.com
+    fingerprint: chrome
+    pbk: cCnvIVdoly4jt5omLeUw7d720zQ_0GSfFXJ0YlvftgU
+    sid: ca10a087c1e2e26d
+    network: grpc
+
+  - name: "trojan-reality"
+    type: trojan
+    server: 8.209.206.213
+    port: 34596
+    password: 1090fe90-6744-4438-909f-4ba5a05c5203
+    security: reality
+    sni: www.microsoft.com
+    fingerprint: chrome
+    pbk: cCnvIVdoly4jt5omLeUw7d720zQ_0GSfFXJ0YlvftgU
+    sid: ca10a087c1e2e26d
+    network: tcp
+
+  - name: "hysteria2"
+    type: hy2
+    server: 8.209.206.213
+    port: 30901
+    uuid: taCoYeSdK3aTjUJiTLIqXQo4HkZ%2F1n8h2Ac0ibPzTfI%3D
+    insecure: true
+    sni: www.microsoft.com
+    allowInsecure: true
+
+  - name: "vmess"
+    type: vmess
+    server: 8.209.206.213
+    port: 12619
+    uuid: 1090fe90-6744-4438-909f-4ba5a05c5203
+    alterId: 0
+    cipher: none
+    security: none
+    sni: ""
+    path: /vm
+    network: ws
+
+  - name: "hysteria2-obfs"
+    type: hy2
+    server: 8.209.206.213
+    port: 32993
+    uuid: VstkmZQNqbXUwkX14wyuGYvzP%2FaY7Rxk8uls%2Bl%2FUf1U%3D
+    insecure: true
+    sni: www.microsoft.com
+    alpn: h3
+    obfs: salamander
+    obfs-password: foAoQ7LH4wXj7mToG%2BtFpg%3D%3D
+
+  - name: "ss2022"
+    type: ss
+    server: 8.209.206.213
+    port: 28762
+    password: MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206YW9yc2ZuSGN0WDY1STZBRHN1T29BZERURCsvSlltNytYUWZaem0zVXhJZz0=
+    cipher: aes-256-gcm
+
+  - name: "ss"
+    type: ss
+    server: 8.209.206.213
+    port: 22064
+    password: YWVzLTI1Ni1nY206SUNPcnJZeTlCdVFlUVgxRGhOM2pCd2Q0RlFHRFNaNWY=
+    cipher: aes-256-cfb
+
+  - name: "tuic-v5"
+    type: tuic
+    server: 8.209.206.213
+    port: 15400
+    uuid: 1090fe90-6744-4438-909f-4ba5a05c5203
+    congestion_control: bbr
+    alpn: h3
+    insecure: true
+    allowInsecure: true
+    sni: www.microsoft.com
